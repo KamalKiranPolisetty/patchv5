@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-patch-blue: #2563eb;
+  --color-patch-blue-hover: #1d4ed8;
+  --color-escalated: #dc2626;
+  --color-resolved: #16a34a;
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: #f8fafc;
+  color: #0f172a;
+  margin: 0;
+}
